@@ -1,0 +1,4 @@
+cd /workspaces/back-end-development-and-apis/build-a-timestamp-microservice
+mkdir /tmp/ts && cp -r server.js package.json public views /tmp/ts && cd /tmp/ts \
+&& git init -b main && git add . && git commit -m "Timestamp microservice" \
+&& gh repo create timestamp-microservice --public --source=. --push
